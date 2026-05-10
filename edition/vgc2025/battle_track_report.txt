@@ -1,0 +1,14 @@
+Wolfe vs higmon ends in [20, 0].
+StocKarpador vs Wolfe ends in [12, 8].
+Botzilla vs Example 11 ends in [20, 0].
+Smart_Jirachi_Championship_AI vs JJJ ends in [10, 12].
+Botzilla vs JJJ ends in [12, 10].
+StocKarpador vs Botzilla ends in [12, 8].
+Yamabuki vs Evo ends in [11, 9].
+IceMonte vs Yamabuki ends in [8, 12].
+LazeCompetitor vs PeachCompetitor ends in [3, 17].
+Caaaden vs minimon ends in [16, 14].
+PeachCompetitor vs Caaaden ends in [7, 13].
+Yamabuki vs Caaaden ends in [12, 8].
+StocKarpador vs Yamabuki ends in [10, 12].
+Yamabuki wins the tournament!
